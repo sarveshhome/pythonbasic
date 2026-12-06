@@ -68,3 +68,10 @@ ax.plot(X,
 ax.legend()
 ax.grid()
 plt.show()
+
+# summary: This code generates two classes of random data points (oranges and lemons) and implements a simple Perceptron-like algorithm to classify them. It initializes a linear decision boundary and iteratively adjusts the slope based on misclassified points, ultimately drawing the final decision boundary that separates the two classes.
+
+##This example demonstrates a simple Perceptron-like classification algorithm. 
+# We generate two classes of random data points, assign labels to them, and initialize a linear decision boundary. 
+# The algorithm checks each point and adjusts the slope based on misclassification. 
+# Finally, it draws a decision boundary to separate the two classes.
