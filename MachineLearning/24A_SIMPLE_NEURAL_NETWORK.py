@@ -33,3 +33,9 @@ print(res, end=", ")
 for point in zip(lemons_x[:10], lemons_y[:10]):
     res = p(point)
 print(res, end=", ")
+
+### summary: This code imports the previously defined module `23leamon_side.py`, 
+# retrieves the generated points for oranges and lemons, 
+# and defines a simple Perceptron class that takes weights as input. 
+# The perceptron computes a weighted sum of the input data and prints 
+# the results for the first 10 points of both oranges and lemons.
