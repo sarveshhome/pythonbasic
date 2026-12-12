@@ -54,3 +54,12 @@ for (index, (x, y)) in enumerate(fruits_coords):
         ax.plot(x, y, "oy",markersize=size)
 
 plt.show()
+
+
+### summary: This code visualizes the relationship between 
+# two fruits (orange and lemon) based on their sweetness and sourness.
+#  It creates a distance function to determine the position of points 
+# relative to various lines defined by different slopes. 
+# The lines are plotted in green if they separate the two fruits 
+# and in red if they do not. The fruits are represented as points on the graph, 
+# with the orange fruit marked in dark orange and the lemon fruit marked in yellow.

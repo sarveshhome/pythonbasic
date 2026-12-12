@@ -1,15 +1,39 @@
 import os
 import importlib.util
 import numpy as np
-spec = importlib.util.spec_from_file_location("leamon_side", os.path.join(os.path.dirname(__file__), "24A_SIMPLE_NEURAL_NETWORK.py"))
-mod = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(mod)
+import matplotlib.pyplot as plt
 
-oranges_x = mod.oranges_x
-oranges_y = mod.oranges_y
-lemons_x = mod.lemons_x
-lemons_y = mod.lemons_y
+def points_within_circle(radius,
+    center=(0, 0),
+    number_of_points=100):
+    center_x, center_y = center
+    r = radius * np.sqrt(np.random.random((number_of_points,)))
+    theta = np.random.random((number_of_points,)) * 2 * np.pi
+    x = center_x + r * np.cos(theta)
+    y = center_y + r * np.sin(theta)
+    return x, y
 
+X = np.arange(0, 8)
+fig, ax = plt.subplots()
+oranges_x, oranges_y = points_within_circle(1.6, (5, 2), 100)
+lemons_x, lemons_y = points_within_circle(1.9, (2, 5), 100)
+
+class Perceptron:
+    def __init__(self, weights):
+        """
+        'weights' can be a numpy array, list or a tuple with the
+        actual values of the weights. The number of input values
+        is indirectly defined by the length of 'weights'
+        """
+        self.weights = np.array(weights)
+
+    def __call__(self, in_data):
+        weighted_input = self.weights * in_data
+        weighted_sum = weighted_input.sum()
+        return weighted_sum
+
+
+p = Perceptron(weights=[-0.45, 0.5])
 
 from collections import Counter
 evaluation = Counter()
@@ -19,6 +43,7 @@ for point in zip(oranges_x, oranges_y):
         evaluation['corrects'] += 1
     else:
         evaluation['wrongs'] += 1
+
 
 
 for point in zip(lemons_x, lemons_y):
