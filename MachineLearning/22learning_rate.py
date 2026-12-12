@@ -75,3 +75,9 @@ plt.show()
 # We generate two classes of random data points, assign labels to them, and initialize a linear decision boundary. 
 # The algorithm checks each point and adjusts the slope based on misclassification. 
 # Finally, it draws a decision boundary to separate the two classes.
+
+### key points: Perceptron algorithm, learning_rate up, learning_rate down, slope up, slope down, 
+                # decision boundary, classification, random data points, oranges and lemons, 
+                # linear classifier, iterative adjustment
+
+
