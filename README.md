@@ -60,7 +60,7 @@ print(type(d), d)  # <class 'decimal.Decimal'> 3.14
 | `09data.py` | Data handling |
 | `10dataReadLabels.py` | Read data with labels |
 | `11dataReadLables_2.py` | Read data with labels (part 2) |
-| `12articifialdata.py` | Artificial data generation |
+| `12articificaldata.py` | Artificial data generation |
 | `13KNeighborsClassifier.py` | K-Nearest Neighbors classifier |
 | `14OTHER_INTERESTING_DISTRIBUTIONS.py` | Other interesting distributions |
 | `15SOLUTION_TO_EXERCISE_1.py` | Solution to exercise 1 |
@@ -70,6 +70,24 @@ print(type(d), d)  # <class 'decimal.Decimal'> 3.14
 | `19LINE_SEPARATION_Neural_networks.py` | Line separation with neural networks |
 | `20bunch_of_lines.py` | Multiple lines visualization |
 | `21binary_classification_of_two linearly_separable_classes.py` | Binary classification of two linearly separable classes |
+| `22learning_rate.py` | Learning rate examples |
+| `23leamon_side.py` | Lemon side examples |
+| `23.1.Leamoan_side.py` | Lemon side examples (part 2) |
+| `24A_SIMPLE_NEURAL_NETWORK.py` | Simple neural network |
+| `25accuracy_our_neural_network.py` | Neural network accuracy |
+| `26decision_boundary.py` | Decision boundary visualization |
+| `27TRAINING_A_NEURAL_NETWORK.py` | Training a neural network |
+| `28PERCEPTRON_CLASS_FROM_SKLEARN.py` | Perceptron class from sklearn |
+| `29CLASSIFYING_IRIS_DATA_WITH_PERCEPTRON_CLASSIFIER.py` | Classifying Iris data with Perceptron |
+| `30STRUCTURE_WEIGHTS_AND_MATRICES.py` | Structure, weights and matrices |
+| `31INITIALIZING_THE_WEIGHT MATRICES.py` | Initializing weight matrices |
+| `32NEURAL_NETWORK_CLASS.py` | Neural network class |
+| `33ACTIVATION_FUNCTIONS_SIGMOID_AND_RELU.py` | Sigmoid and ReLU activation functions |
+| `34ReLU_Function.py` | ReLU function |
+| `35Adding_ReLU_function.py` | Adding ReLU function |
+| `36BACKPROPAGATION_IN_NEURAL_NETWORKS.py` | Backpropagation in neural networks |
+| `37TRAINING_NEURAL_NETWORK_WITH_PYTHON.py` | Training neural network with Python |
+| `38SOFTMAX_AS_ACTIVATION_FUNCTION.py` | Softmax as activation function |
 
 ## Setup
 
